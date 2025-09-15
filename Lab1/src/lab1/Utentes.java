@@ -39,5 +39,10 @@ public String getName() {
 public String getGenero() {
 	return genero;
 }
+@Override
+public String toString() {
+	return "Utentes [name=" + name + ", genero=" + genero + ", idade=" + idade + ", altura=" + altura + ", peso=" + peso
+			+ "]";
+}
 
 }
