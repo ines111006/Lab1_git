@@ -44,5 +44,10 @@ public String toString() {
 	return "Utentes [name=" + name + ", genero=" + genero + ", idade=" + idade + ", altura=" + altura + ", peso=" + peso
 			+ "]";
 }
-
+public float imcMassaCorporal(int peso,float altura) {
+	float imc = peso/(altura*altura);
+	return imc;
+	
+	
+}
 }
